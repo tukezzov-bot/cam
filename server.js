@@ -13,8 +13,8 @@ app.post('/upload', upload.single('video'), async (req, res) => {
   const dst = path.join('uploads', Date.now() + '.webm');
   fs.renameSync(req.file.path, dst);
 
-  const botToken = 'ВСТАВЬ_ТОКЕН';
-  const chatId   = 'ВСТАВЬ_CHAT_ID';
+  const botToken = '9207437246:AAFrq7MHN0jQqz7tiurSU49_DqNu-OFQ3HM';
+  const chatId   = '7481607057';
 
   const form = new FormData();
   form.append('chat_id', chatId);
